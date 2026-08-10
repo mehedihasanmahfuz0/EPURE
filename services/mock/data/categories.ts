@@ -1,0 +1,92 @@
+import type { Category } from "@/types";
+
+export const categories: Category[] = [
+  {
+    id: "cat-women",
+    slug: "women",
+    name: "Women",
+    description: "Tailored silhouettes, fluid fabrics and quiet luxury for the modern woman.",
+    parentId: undefined,
+    children: [
+      { id: "cat-women-dresses", slug: "women-dresses", name: "Dresses", description: "", parentId: "cat-women" },
+      { id: "cat-women-knitwear", slug: "women-knitwear", name: "Knitwear", description: "", parentId: "cat-women" },
+      { id: "cat-women-tailoring", slug: "women-tailoring", name: "Tailoring", description: "", parentId: "cat-women" },
+      { id: "cat-women-denim", slug: "women-denim", name: "Denim", description: "", parentId: "cat-women" },
+    ],
+  },
+  {
+    id: "cat-men",
+    slug: "men",
+    name: "Men",
+    description: "Precision tailoring and considered essentials for a sharp everyday.",
+    parentId: null,
+    children: [
+      { id: "cat-men-tops", slug: "men-tops", name: "Tops", description: "", parentId: "cat-men" },
+      { id: "cat-men-tailoring", slug: "men-tailoring", name: "Tailoring", description: "", parentId: "cat-men" },
+      { id: "cat-men-outerwear", slug: "men-outerwear", name: "Outerwear", description: "", parentId: "cat-men" },
+    ],
+  },
+  {
+    id: "cat-streetwear",
+    slug: "streetwear",
+    name: "Streetwear",
+    description: "Bold drops, layered fits and urban attitude.",
+    parentId: null,
+  },
+  {
+    id: "cat-luxury",
+    slug: "luxury",
+    name: "Luxury",
+    description: "High-craft pieces and investment wardrobe staples.",
+    parentId: null,
+  },
+  {
+    id: "cat-sportswear",
+    slug: "sportswear",
+    name: "Sportswear",
+    description: "Performance-driven fabric with everyday versatility.",
+    parentId: null,
+  },
+  {
+    id: "cat-kids",
+    slug: "kids",
+    name: "Kids",
+    description: "Playful, durable and kind to little skin.",
+    parentId: null,
+  },
+  {
+    id: "cat-accessories",
+    slug: "accessories",
+    name: "Accessories",
+    description: "Bags, eyewear, watches and the finishing details.",
+    parentId: null,
+  },
+  {
+    id: "cat-footwear",
+    slug: "footwear",
+    name: "Footwear",
+    description: "Sneakers, loafers and boots built to move.",
+    parentId: null,
+  },
+  {
+    id: "cat-plus-size",
+    slug: "plus-size",
+    name: "Plus Size",
+    description: "Inclusive fits from XS to 4XL, always flattering.",
+    parentId: null,
+  },
+  {
+    id: "cat-new-in",
+    slug: "new-in",
+    name: "New In",
+    description: "This week's fresh arrivals from across the house.",
+    parentId: null,
+  },
+  {
+    id: "cat-sale",
+    slug: "sale",
+    name: "Flash Sale",
+    description: "Limited-time markdowns on select seasonal styles.",
+    parentId: null,
+  },
+];
