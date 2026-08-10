@@ -436,7 +436,7 @@ export const products: Product[] = [
     status: "active",
     availability: "in_stock",
     price: { amount: 265, currency: "USD" },
-    images: [u("photo-1524024973431-2ad916746881", "Lightweight technical parka")],
+    images: [u("photo-1644409240202-b67772cb6dc1", "Isthmus Lightweight Parka")],
     colors: ["#3a3a3f", "#555a60"],
     sizes: ["S", "M", "L", "XL"],
     tags: ["outerwear", "men"],
